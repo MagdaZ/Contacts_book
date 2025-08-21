@@ -1,0 +1,13 @@
+id,name,surname,mobile,email
+1,Jan,Kowalski,123456789,jan@example.com
+2,Anna,Nowak,987654321,anna.nowak@example.com
+3,Jan,Nowak,555555555,jan.nowak@example.com
+4,Jan,Kowalski,123456789,jan@example.com
+5,Anna,Nowak,987654321,
+6,Jan,Nowak,555555555,
+7,test,testowy,343434343,test@test.com
+8,jan,janek,456-768-987,
+9,ma,oko,,
+10,Jadwiga,Biega,,
+11,jkjk,jkjk,123456789,
+12,test,test,123456789,q@q.com
